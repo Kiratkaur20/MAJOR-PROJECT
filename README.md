@@ -20,11 +20,11 @@ The project is divided into Minor and Major phases as per academic guidelines.
 
 | Folder | Description |
 |------|------------|
-| 01_Attack_Report | Red Team attack execution and evidence |
-| 02_Investigation_Report | SIEM log analysis and IOC identification |
-| 03_Hardening_Report | Security controls and configurations applied |
-| 04_Final_Security_Posture_Report | Before/After comparison and final assessment |
-| 05_Azure_Screenshots_Student_Name_Visible | Proof of infrastructure ownership |
+| 01_Attack report | Red Team attack execution and evidence |
+| 02_Investigation report | SIEM log analysis and IOC identification |
+| 03_Hardening report | Security controls and configurations applied |
+| 04_Final securityn posture report | Before/After comparison and final assessment |
+| 05_Azure screenshots student name visible | Proof of infrastructure ownership |
 
 ## Technologies Used
 - Microsoft Azure
@@ -36,4 +36,5 @@ The project is divided into Minor and Major phases as per academic guidelines.
 
 ## Disclaimer
 This project was performed in a controlled academic environment strictly for educational purposes.﻿# MAJOR-PROJECT
+
 
